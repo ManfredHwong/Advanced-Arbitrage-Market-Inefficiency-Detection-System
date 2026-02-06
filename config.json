@@ -1,0 +1,114 @@
+{
+  "api": {
+    "odds_api_key": "YOUR_API_KEY_HERE",
+    "cache_expiry_seconds": 60,
+    "request_timeout": 10
+  },
+  
+  "notifications": {
+    "enabled": ["console"],
+    
+    "console": {
+      "enabled": true,
+      "color_output": true
+    },
+    
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "use_tls": true,
+      "from_email": "your_email@gmail.com",
+      "to_email": "recipient@gmail.com",
+      "username": "your_email@gmail.com",
+      "password": "your_app_password"
+    },
+    
+    "telegram": {
+      "enabled": false,
+      "bot_token": "YOUR_BOT_TOKEN",
+      "chat_id": "YOUR_CHAT_ID"
+    },
+    
+    "webhook": {
+      "enabled": false,
+      "url": "https://your-webhook-url.com/endpoint",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json"
+      }
+    }
+  },
+  
+  "bankroll": {
+    "total_bankroll": 10000.0,
+    "max_stake_percentage": 5.0,
+    "min_profit_threshold": 0.5,
+    "kelly_criterion": false,
+    "conservative_kelly": 0.25
+  },
+  
+  "monitoring": {
+    "enabled": false,
+    "interval_seconds": 60,
+    "sports": [
+      "upcoming",
+      "basketball_nba",
+      "americanfootball_nfl",
+      "soccer_epl"
+    ],
+    "markets": [
+      "h2h",
+      "spreads",
+      "totals"
+    ],
+    "regions": [
+      "us",
+      "uk",
+      "eu",
+      "au"
+    ]
+  },
+  
+  "filtering": {
+    "min_profit_percentage": 0.5,
+    "max_risk_score": 7.0,
+    "exclude_bookmakers": [],
+    "only_bookmakers": [],
+    "min_event_start_hours": 0.5,
+    "max_event_start_hours": 168
+  },
+  
+  "database": {
+    "path": "arbitrage_history.db",
+    "backup_enabled": true,
+    "backup_interval_days": 7
+  },
+  
+  "web_dashboard": {
+    "enabled": false,
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false
+  },
+  
+  "export": {
+    "auto_export_csv": false,
+    "csv_directory": "./exports",
+    "include_historical": true
+  },
+  
+  "advanced": {
+    "detect_middles": true,
+    "detect_value_bets": true,
+    "calculate_ev": true,
+    "track_closing_line_value": false
+  },
+  
+  "risk_management": {
+    "max_daily_stake": 1000.0,
+    "max_opportunities_per_day": 20,
+    "require_manual_approval": false,
+    "stop_loss_percentage": 20.0
+  }
+}
